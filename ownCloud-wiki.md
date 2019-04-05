@@ -13,4 +13,4 @@ Une fois le serveur "lamp" installé, il suffit de lancer la machine virtuelle s
 ## Problème(s) rencontré(s) 
 
 En premier lieu, il est important de noter que l'archivage automatique des documents n'est pas possible sans créer de script prévu à cet effet.  
-De plus, notre client(e) nous a demandé s'il était possible de changer la page d’accueil d'ownCloud. Après recherche, il s'est avéré que cela n'était pas possible.
+De plus, notre client(e) nous a demandé s'il était possible de changer la page d’accueil d'ownCloud. Après recherches, il s'est avéré que cela n'était pas possible.
