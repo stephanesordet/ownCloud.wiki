@@ -1,5 +1,5 @@
 # Wiki ownCloud
->Ce wiki a pour but de mettre en lumière les éventuels problèmes rencontrés lors de la mise en place d'ownCloud sur un serveur.
+**Ce wiki a pour but de mettre en lumière les éventuels problèmes rencontrés lors de la mise en place d'ownCloud sur un serveur.**
 
 ## Explication d'ownCloud
 
