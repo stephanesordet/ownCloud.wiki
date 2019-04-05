@@ -1,1 +1,1 @@
-Société CloudBrothers SA et ses collaborateurs.
+CloudBrothers SA
